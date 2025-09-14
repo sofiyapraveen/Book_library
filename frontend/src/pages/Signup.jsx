@@ -31,7 +31,7 @@ const Signup = () => {
     }
 
     try {
-      const url = "http://localhost:8080/auth/signup";
+      const url = "https://book-library-five-gilt.vercel.app/";
       const response = await fetch(url, {
         method: "POST",
         headers: {
